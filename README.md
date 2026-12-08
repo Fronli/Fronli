@@ -1,7 +1,7 @@
 <div align="center">
 <!-- <!---->-->
 <!---->
-<h1 align="center">Hey, I'm Anthony Fu 👋</h1>
+<h1 align="center">Hey, I'm Fronli 👋</h1>
 <h6>Full-Stack Developer</h6>
 </div> 
 
@@ -10,7 +10,7 @@
   <img src="https://img.shields.io/badge/LinkedIn-Gabriele%20Grandinetti-0077B5?style=for-the-badge&logo=data:image/svg%2Bxml%3Bbase64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMCAyMCI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTEyNCwtNzMxOSkiPjxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik0xNDQsNzMzOSBMMTQwLDczMzkgTDE0MCw3MzMyLjAwMSBDMTQwLDczMzAuMDgxIDEzOS4xNTMsNzMyOS4wMSAxMzcuNjM0LDczMjkuMDEgQzEzNS45ODEsNzMyOS4wMSAxMzUsNzMzMC4xMjYgMTM1LDczMzIuMDAxIEwxMzUsNzMzOSBMMTMxLDczMzkgTDEzMSw3MzI2IEwxMzUsNzMyNiBMMTM1LDczMjcuNDYyIEMxMzUsNzMyNy40NjIgMTM2LjI1NSw3MzI1LjI2IDEzOS4wODMsNzMyNS4yNiBDMTQxLjkxMiw3MzI1LjI2IDE0NCw3MzI2Ljk4NiAxNDQsNzMzMC41NTggTDE0NCw3MzM5IEwxNDQsNzMzOSBaIE0xMjYuNDQyLDczMjMuOTIxIEMxMjUuMDkzLDczMjMuOTIxIDEyNCw3MzIyLjgxOSAxMjQsNzMyMS40NiBDMTI0LDczMjAuMTAyIDEyNS4wOTMsNzMxOSAxMjYuNDQyLDczMTkgQzEyNy43OSw3MzE5IDEyOC44ODMsNzMyMC4xMDIgMTI4Ljg4Myw3MzIxLjQ2IEMxMjguODg0LDczMjIuODE5IDEyNy43OSw3MzIzLjkyMSAxMjYuNDQyLDczMjMuOTIxIEwxMjYuNDQyLDczMjMuOTIxIFogTTEyNCw3MzM5IEwxMjksNzMzOSBMMTI5LDczMjYgTDEyNCw3MzI2IEwxMjQsNzMzOSBaIi8+PC9nPjwvc3ZnPg=="/>
 </a>
 
-  <a href="https://antfu.me" target="_blank">
+  <a href="https://github.com/fronli" target="_blank">
     <img src="https://img.shields.io/badge/website-gabrielegrandinetti.dev-F7DF1E?style=for-the-badge&logo=devbox&logoColor=%23ffffff"/>
   </a>
 
@@ -30,7 +30,6 @@
 - 🔭 <em>✏️ A sentence about you and what you do.</em>
 - 💡 <em>✏️ A sentence about you and what you do.</em>
 - 🌐 <em>✏️ A sentence about you and what you do.</em>
-
 
 ## 🛠️ Tech Stack
 
@@ -71,7 +70,6 @@
 ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
 ![JUnit](https://img.shields.io/badge/JUnit5-25A162?style=flat-square&logo=junit5&logoColor=white)
 
-
 ## 🚀 Featured Project — PagaTu
 
 > <em>✏️ What you built and why it matters.</em>
@@ -85,31 +83,30 @@
 | **DevOps** | Docker · GitHub Actions · PM2 |
 
 <p>
-  <a href="https://github.com/antfu?tab=repositories">
+  <a href="https://github.com/fronli?tab=repositories">
     <img src="https://img.shields.io/badge/Backend%20Repo-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 <br></br>
-  <a href="https://github.com/antfu?tab=repositories">
+  <a href="https://github.com/fronli?tab=repositories">
     <img src="https://img.shields.io/badge/Frontend%20Repo-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
-
 
 ## 📊 GitHub Stats
 
 <div align="center">
  
-<img src="https://streak-stats.demolab.com/?user=antfu&theme=dark&hide_border=true" height="160"/>
+<img src="https://streak-stats.demolab.com/?user=fronli&theme=dark&hide_border=true" height="160"/>
   
-![](https://github-readme-stats.shion.dev/api?username=antfu&theme=dark&hide_border=true&include_all_commits=false&count_private=true)
+![](https://github-readme-stats.shion.dev/api?username=fronli&theme=dark&hide_border=true&include_all_commits=false&count_private=true)
 
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=antfu&theme=dark&hide_border=true&include_all_commits=false&count_private=true&layout=compact)
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=fronli&theme=dark&hide_border=true&include_all_commits=false&count_private=true&layout=compact)
 
-<img src="https://img.shields.io/github/followers/antfu?label=Followers&style=for-the-badge&logo=github&color=1a1b27&labelColor=0D1117"/>
+<img src="https://img.shields.io/github/followers/fronli?label=Followers&style=for-the-badge&logo=github&color=1a1b27&labelColor=0D1117"/>
 
-<img src="https://img.shields.io/github/stars/antfu?affiliations=OWNER&label=Total%20Stars&style=for-the-badge&logo=github&color=1a1b27&labelColor=0D1117"/>
+<img src="https://img.shields.io/github/stars/fronli?affiliations=OWNER&label=Total%20Stars&style=for-the-badge&logo=github&color=1a1b27&labelColor=0D1117"/>
 
-<img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/antfu&label=Profile%20Views&query=$.public_repos&style=for-the-badge&color=1a1b27&labelColor=0D1117&logo=github"/>
+<img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/fronli&label=Profile%20Views&query=$.public_repos&style=for-the-badge&color=1a1b27&labelColor=0D1117&logo=github"/>
 </div>
 
-<p align="center"><sub>Anthony Fu · <a href="https://www.gitskins.com/readme-generator?template=community-cat-fullstack-read-me-4a6c">Cat Fullstack Read.me</a> template by <a href="https://www.gitskins.com/creators/Lele97">@Lele97</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+<p align="center"><sub>Fronli · <a href="https://www.gitskins.com/readme-generator?template=community-cat-fullstack-read-me-4a6c">Cat Fullstack Read.me</a> template by <a href="https://www.gitskins.com/creators/Lele97">@Lele97</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=fronli">GitSkins</a></sub></p>
